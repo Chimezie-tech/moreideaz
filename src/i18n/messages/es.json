@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "title": "EdgeDesk — Tu cabina de trading",
+    "description": "Diario de trading, alertas de ballenas y sentimiento de noticias con IA en una sola cabina."
+  },
+  "nav": {
+    "features": "Funciones",
+    "pricing": "Precios",
+    "login": "Entrar",
+    "getStarted": "Empieza gratis"
+  },
+  "hero": {
+    "badge": "Analítica de trading con IA",
+    "title": "Opera con datos,",
+    "titleAccent": "no con suposiciones.",
+    "subtitle": "EdgeDesk unifica tu diario de trading, alertas de ballenas y sentimiento de noticias con IA en una sola cabina.",
+    "ctaPrimary": "Empieza gratis",
+    "ctaSecondary": "Ver demo"
+  },
+  "preview": {
+    "pnl": "PnL neto",
+    "winRate": "Tasa de acierto",
+    "trades": "Operaciones",
+    "ai": "Insight IA",
+    "aiText": "Pierdes el 78% de las operaciones abiertas después de las 14:00. Considera un cierre obligatorio a esa hora."
+  },
+  "footer": {
+    "rights": "Todos los derechos reservados."
+  }
+}
