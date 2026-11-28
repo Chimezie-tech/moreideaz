@@ -26,5 +26,25 @@
   },
   "footer": {
     "rights": "Todos los derechos reservados."
-  }
+  },
+  "auth": {
+  "title": "Bienvenido de nuevo",
+  "subtitle": "Entra en tu cabina",
+  "email": "Correo",
+  "password": "Contraseña",
+  "signIn": "Entrar",
+  "signUp": "Crear cuenta",
+  "switchToSignUp": "¿Nuevo aquí? Crea una cuenta",
+  "switchToSignIn": "¿Ya tienes cuenta? Entra",
+  "error": "Correo o contraseña incorrectos"
+},
+"dashboard": {
+  "nav": { "dashboard": "Panel", "journal": "Diario", "alerts": "Alertas", "sentiment": "Sentimiento", "settings": "Ajustes" },
+  "logout": "Salir",
+  "kpi": { "pnl": "PnL neto", "winRate": "Tasa de acierto", "trades": "Operaciones", "bestDay": "Mejor día" },
+  "equityTitle": "Curva de equity",
+  "aiTitle": "Insight IA",
+  "aiText": "Pierdes el 78% de las operaciones abiertas después de las 14:00. Considera un cierre obligatorio a esa hora.",
+  "stubText": "Este módulo llega en la próxima fase. La cabina ya está activa."
+}
 }

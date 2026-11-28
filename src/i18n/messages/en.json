@@ -26,5 +26,26 @@
   },
   "footer": {
     "rights": "All rights reserved."
-  }
+  },
+
+  "auth": {
+  "title": "Welcome back",
+  "subtitle": "Log in to your cockpit",
+  "email": "Email",
+  "password": "Password",
+  "signIn": "Log in",
+  "signUp": "Create account",
+  "switchToSignUp": "New here? Create an account",
+  "switchToSignIn": "Already have an account? Log in",
+  "error": "Invalid email or password"
+},
+"dashboard": {
+  "nav": { "dashboard": "Dashboard", "journal": "Journal", "alerts": "Alerts", "sentiment": "Sentiment", "settings": "Settings" },
+  "logout": "Log out",
+  "kpi": { "pnl": "Net PnL", "winRate": "Win rate", "trades": "Trades", "bestDay": "Best day" },
+  "equityTitle": "Equity curve",
+  "aiTitle": "AI insight",
+  "aiText": "You lose 78% of trades opened after 2 PM. Consider a hard stop at 14:00.",
+  "stubText": "This module lands in the next phase. The cockpit shell is live now."
+}
 }
